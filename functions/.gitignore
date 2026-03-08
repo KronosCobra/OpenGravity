@@ -1,0 +1,33 @@
+# Dependency directories
+node_modules/
+functions/node_modules/
+
+# Environment variables (¡MUY IMPORTANTE!)
+.env
+functions/.env
+*.local
+
+# Firebase Service Account (¡CRÍTICO!)
+service-account.json
+firebase-*.json
+
+# TypeScript compiled files
+lib/
+functions/lib/
+typings/
+*.js.map
+
+# Optional npm cache and debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm/
+
+# IDE files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
